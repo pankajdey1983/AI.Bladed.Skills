@@ -1,0 +1,14 @@
+name: ai-bladed-skills
+version: 0.1.0
+description: Reusable AI skills and agent context for SDLC workflows
+author: pankde
+# Which agent platforms to deploy to (uncomment to pin):
+# targets:
+#   - copilot
+#   - claude
+
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
